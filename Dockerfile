@@ -4,7 +4,7 @@ RUN pip install streamlit
 
 WORKDIR /var
 
-COPY app.py
+COPY app.py .
 
 EXPOSE 8501
 
